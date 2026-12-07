@@ -1,0 +1,297 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39b2a1ba76a144eeaaf8216383c02d68, type: 3}
+  m_Name: LPSymbolInstaller
+  m_EditorClassIdentifier: 
+  symbolSetup:
+    SymbolMA1Setup:
+      sprite: {fileID: 21300000, guid: 28b235d438e1b034d8757d8f4f8c149a, type: 3}
+      csRule:
+        reward: 0000000000000000140000003200000096000000
+        substitutesForWild: 1
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: 23c74b143a9e44a42a20467f65e07c63, type: 3}
+        - {fileID: 21300000, guid: ffcfa3c8ca91bda4d9441ccaffc88120, type: 3}
+        - {fileID: 21300000, guid: 699b841c8e398f84187ce59b342cb890, type: 3}
+        - {fileID: 21300000, guid: de5dc362719ad3f4b93b39e5b419a628, type: 3}
+        - {fileID: 21300000, guid: 3e13c159d51ddca4eacf278462bd3ae4, type: 3}
+        - {fileID: 21300000, guid: 0383daf825d915045970443af44dc266, type: 3}
+        - {fileID: 21300000, guid: 80e0d5e4b06612b4089ac9620551e7f4, type: 3}
+        - {fileID: 21300000, guid: 6652db6eb4592a04285ece1d7d2735ea, type: 3}
+        - {fileID: 21300000, guid: f27a725d0b367ed4aaa4bae9dec734cf, type: 3}
+        - {fileID: 21300000, guid: 1afdc5dc3dff5fc4186eaa9b6deac89f, type: 3}
+        - {fileID: 21300000, guid: b4959077662a0434590bd9d57185992f, type: 3}
+        - {fileID: 21300000, guid: fc2c504397432744ab35c62e0b0f38f7, type: 3}
+        - {fileID: 21300000, guid: 282bd40ca4b3e514c98146c12b1730dd, type: 3}
+        - {fileID: 21300000, guid: 608b10189f852b745a87a56cf627cfc4, type: 3}
+        - {fileID: 21300000, guid: c35e6021ba320ab40976d6abc136e280, type: 3}
+        - {fileID: 21300000, guid: 7a92304f5411b604fb39b24b55a1d40a, type: 3}
+        - {fileID: 21300000, guid: 9b9f87318c3d6e041a0a4a0464d0cdb6, type: 3}
+        - {fileID: 21300000, guid: c36b872c3cdb3c7479e7eaf918b614c8, type: 3}
+        - {fileID: 21300000, guid: 3df8ca1f606a8304a9b68ef7c37cd084, type: 3}
+        - {fileID: 21300000, guid: 03aeb49b2c8f3f540a9ec3935315b64a, type: 3}
+        - {fileID: 21300000, guid: 01de5b4f6ccbe3248b6b46965c70f68b, type: 3}
+        - {fileID: 21300000, guid: 0e76bf5b27511154eb5ba10b052dc085, type: 3}
+        duration: 1
+        delay: 0
+    SymbolMA2Setup:
+      sprite: {fileID: 21300000, guid: 12d9222299d83064c8ab588298e62479, type: 3}
+      csRule:
+        reward: 0000000000000000140000003c000000a0000000
+        substitutesForWild: 1
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: 17f57e4524f8e344ea01785a1cb479aa, type: 3}
+        - {fileID: 21300000, guid: 81d8daadd77354f4d95c049cc32fe8f9, type: 3}
+        - {fileID: 21300000, guid: 217329364b4879b4c82d6f6451e38b26, type: 3}
+        - {fileID: 21300000, guid: 9ba7c9694da7bc84cbd076b743096e8b, type: 3}
+        - {fileID: 21300000, guid: 68c7a784445f01548a8fb88ad907ad9a, type: 3}
+        - {fileID: 21300000, guid: 129c22de731b5ec469e19b30275c4686, type: 3}
+        - {fileID: 21300000, guid: 361eb030bb6e9294bafef0e2565e9390, type: 3}
+        - {fileID: 21300000, guid: e36b8678a2b89554ca372841c81ec474, type: 3}
+        - {fileID: 21300000, guid: b69043180d4b7dc4badede37cefda1ff, type: 3}
+        - {fileID: 21300000, guid: ca19deb62e8f19e47abe08091f82c599, type: 3}
+        - {fileID: 21300000, guid: b109498cdc0ad9849aa4587824261af9, type: 3}
+        - {fileID: 21300000, guid: 198a30dbb886e554aa90981421e4e437, type: 3}
+        - {fileID: 21300000, guid: 41c99f10e97bbae4ea4d48e804acf161, type: 3}
+        - {fileID: 21300000, guid: e6dce46d51930214f8fcc0af86d1b78d, type: 3}
+        - {fileID: 21300000, guid: 90ec0bdbb175f5d46a4478cf95f55ada, type: 3}
+        - {fileID: 21300000, guid: 2f590eef73a88b8408e7131c8faade19, type: 3}
+        duration: 1
+        delay: 0
+    SymbolMA3Setup:
+      sprite: {fileID: 21300000, guid: b5a5d09ee0357624aa8e490555738928, type: 3}
+      csRule:
+        reward: 000000000000000014000000320000008c000000
+        substitutesForWild: 1
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: 00a685bb830d8d14cb25cb5ca62cf7ea, type: 3}
+        - {fileID: 21300000, guid: e3fbbda699278a04cbed87d1c5c93b66, type: 3}
+        - {fileID: 21300000, guid: 875cdd9d8cb7aaa4baee9492752abbfc, type: 3}
+        - {fileID: 21300000, guid: f51446c6b47c88541afb7bb44a79c302, type: 3}
+        - {fileID: 21300000, guid: ab8962e13151aca4eb32ab1b36589583, type: 3}
+        - {fileID: 21300000, guid: 2b796323eb2188143bcba1f234b821de, type: 3}
+        - {fileID: 21300000, guid: 01e1c0657a9f7aa4abf3256ad39f73d3, type: 3}
+        - {fileID: 21300000, guid: e81730afae0be7a409c3710a2471059c, type: 3}
+        - {fileID: 21300000, guid: f5190b09f35cb2a4ba0edef32918d2b6, type: 3}
+        - {fileID: 21300000, guid: 790fe02019b5e7e40b6a9cf3562125be, type: 3}
+        - {fileID: 21300000, guid: f0a527548317dc44bba27ca247e32726, type: 3}
+        - {fileID: 21300000, guid: bdd3bfc54f0e5c44eb24bbad494c4ed1, type: 3}
+        - {fileID: 21300000, guid: 8b7d406a4cbbb7a4d9443f08d8fc3bb8, type: 3}
+        - {fileID: 21300000, guid: 1de8723c9655d8646b4312e4938d6da3, type: 3}
+        duration: 1
+        delay: 0
+    SymbolMA4Setup:
+      sprite: {fileID: 21300000, guid: f1d8db18b4e3b3c40aa33adb8e5c3ad3, type: 3}
+      csRule:
+        reward: 00000000000000000f0000002d00000082000000
+        substitutesForWild: 1
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: 39ebb06ffaf849d4882f574633d86b9f, type: 3}
+        - {fileID: 21300000, guid: 6ffb1262586278c42b7ba54b1bc8017a, type: 3}
+        - {fileID: 21300000, guid: 0d3852c0d403fa849a5f269d0e60ce07, type: 3}
+        - {fileID: 21300000, guid: 855b1f1eba4c0b248b407b105180ae16, type: 3}
+        - {fileID: 21300000, guid: 8d3a88bb6c4382246bd1d00a2d3893b2, type: 3}
+        - {fileID: 21300000, guid: 6e6ed8b8e5be14441ab299505184dc25, type: 3}
+        - {fileID: 21300000, guid: 94ffbcc24a4bce344bc00dec6aea391a, type: 3}
+        - {fileID: 21300000, guid: df551573a562a4b458850b1ebf04dd4e, type: 3}
+        - {fileID: 21300000, guid: 8874242da626a4645aff2eeeedf0a056, type: 3}
+        - {fileID: 21300000, guid: ae84c7a6ba9863d438d061fa28b1db2b, type: 3}
+        - {fileID: 21300000, guid: 5b6e242acb0ae3e43b050763c61c3a97, type: 3}
+        - {fileID: 21300000, guid: 35066b4778f43a244a27792baa4b2231, type: 3}
+        - {fileID: 21300000, guid: 80b9fc63f1e40c64aa783aff7f332932, type: 3}
+        - {fileID: 21300000, guid: 2ef1323c8d306f4478effefc4cf5d7fe, type: 3}
+        - {fileID: 21300000, guid: b27e44dbb94347e4b8311cba17e9d6eb, type: 3}
+        - {fileID: 21300000, guid: 4aee807af3d57484badef66196adcfbd, type: 3}
+        duration: 1
+        delay: 0
+    SymbolMI1Setup:
+      sprite: {fileID: 21300000, guid: 336ef19355ffa9241adf2713b53f4998, type: 3}
+      csRule:
+        reward: 00000000000000000f0000002300000064000000
+        substitutesForWild: 1
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: 91d36ac404af83b44978a8da65f8eebf, type: 3}
+        - {fileID: 21300000, guid: 94c563c29cc540a40aff92eef60f6088, type: 3}
+        - {fileID: 21300000, guid: 318e6da576fcf5b429ff86dd48527bd8, type: 3}
+        - {fileID: 21300000, guid: b0faff94a9dd0884f82e53ccc5a6973a, type: 3}
+        - {fileID: 21300000, guid: ece228d7188db1c44a6bbc3477d4c73e, type: 3}
+        - {fileID: 21300000, guid: dde6033ddc9de894cbcd241c15d1dbff, type: 3}
+        - {fileID: 21300000, guid: 84d18347df7d6d945a68fd7f5368c441, type: 3}
+        - {fileID: 21300000, guid: 8204c587b1a360644a1d2996a647711c, type: 3}
+        - {fileID: 21300000, guid: 27f90f15c042ebd4480e20ad3af63167, type: 3}
+        - {fileID: 21300000, guid: 0701e0a3be71e1f4281f5fe0e0878d17, type: 3}
+        - {fileID: 21300000, guid: 78a340d980544c64b86fa8e11b1b9edd, type: 3}
+        - {fileID: 21300000, guid: 3d7945026dad80c4ab3c3e717887401c, type: 3}
+        - {fileID: 21300000, guid: 19e11b82341b3d942b7926037c288b55, type: 3}
+        - {fileID: 21300000, guid: 6c6efbbff8ae2374f9d8b657e3b22bb4, type: 3}
+        - {fileID: 21300000, guid: 713f86e89fcfc4843a8293070f40939b, type: 3}
+        - {fileID: 21300000, guid: 2ccf8e324deebb4408e3a0f2f78d0976, type: 3}
+        - {fileID: 21300000, guid: d11e89095938b2646bd5520a71f484ad, type: 3}
+        - {fileID: 21300000, guid: cdd79129941b3a94c8a546f3f4d56ab7, type: 3}
+        - {fileID: 21300000, guid: 648d93b3dfd4aeb48b4bf24908214854, type: 3}
+        - {fileID: 21300000, guid: d9e2ca58040e1954ea9fd3971dff027f, type: 3}
+        - {fileID: 21300000, guid: 647e42c55edf35b48b44ca0595c6b995, type: 3}
+        duration: 1
+        delay: 0
+    SymbolMI2Setup:
+      sprite: {fileID: 21300000, guid: fa6d4dc7c2749034180954fce9a03043, type: 3}
+      csRule:
+        reward: 00000000000000000a0000001e0000005a000000
+        substitutesForWild: 1
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: 43079f17c89e35a428b85068aa959c4f, type: 3}
+        - {fileID: 21300000, guid: d63c59cc3f4393442a056cd02330b9f9, type: 3}
+        - {fileID: 21300000, guid: cdf4dc277aa005b45b7dd141e4b94c38, type: 3}
+        - {fileID: 21300000, guid: 26842a82f9aa59245873ba841a74883a, type: 3}
+        - {fileID: 21300000, guid: f5d5b7d60bfb7924e90a6892af62074d, type: 3}
+        - {fileID: 21300000, guid: dbca961462a21f743a79db57bb0ebf5c, type: 3}
+        - {fileID: 21300000, guid: f8cbb8f81097e4f45a0b516e7d0f69ef, type: 3}
+        - {fileID: 21300000, guid: e8691c5880bbb104db93d917964f4ee0, type: 3}
+        - {fileID: 21300000, guid: 139de53e90ee1994f9db8376fb23372a, type: 3}
+        - {fileID: 21300000, guid: d029db599b37d9e4f98b51417d9d381a, type: 3}
+        - {fileID: 21300000, guid: 58d87c39b3d668b4ebb5ee5055c0e483, type: 3}
+        - {fileID: 21300000, guid: 7156fe68307c6884b912f90bd89d41f1, type: 3}
+        - {fileID: 21300000, guid: efbda870e3b6dd44993699f0b9a31d50, type: 3}
+        - {fileID: 21300000, guid: a16a47ac2d6423c4fa73466c7a594df0, type: 3}
+        - {fileID: 21300000, guid: afc8cf0d2369fbe47bfde1772da775bf, type: 3}
+        - {fileID: 21300000, guid: 108abed65292d60419f79bf08eae7de3, type: 3}
+        - {fileID: 21300000, guid: 881af3a09715dc748bdb699f6fc08b2e, type: 3}
+        - {fileID: 21300000, guid: 2852ac1a7f0c3304c9c6f4af3f971fe3, type: 3}
+        - {fileID: 21300000, guid: 361932c95b8362c4c95b93ae2779814a, type: 3}
+        - {fileID: 21300000, guid: 2e01cd25703c8e04094f1f5708c8e90b, type: 3}
+        - {fileID: 21300000, guid: 807cd2563b87afe47a4c079e62210ccd, type: 3}
+        duration: 1
+        delay: 0
+    SymbolMI3Setup:
+      sprite: {fileID: 21300000, guid: ae035f493b3d9e94095428c09b430a01, type: 3}
+      csRule:
+        reward: 00000000000000000a0000001e00000050000000
+        substitutesForWild: 1
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: 1657ca6106f6fd246886ebb7a7e05c1b, type: 3}
+        - {fileID: 21300000, guid: 2c40a15fe0d15344ca01d6e33ac258a2, type: 3}
+        - {fileID: 21300000, guid: f8855081a9bbf3f41a7ba5d238e1d79f, type: 3}
+        - {fileID: 21300000, guid: 541d06cd56801ef4dbacad885b95b619, type: 3}
+        - {fileID: 21300000, guid: 4474a8a008d2ec8469a627225febc448, type: 3}
+        - {fileID: 21300000, guid: 6b6922def17612a4a8520a2f10ae8176, type: 3}
+        - {fileID: 21300000, guid: f322abdac35d3614bb2b6e4d177daf82, type: 3}
+        - {fileID: 21300000, guid: dbee2bacbf3bf6143a40fdecf01fde3e, type: 3}
+        - {fileID: 21300000, guid: c010267072033314da7a0d2145c00b7d, type: 3}
+        - {fileID: 21300000, guid: 299ecfed5c2c88246b28b30a74a29f47, type: 3}
+        - {fileID: 21300000, guid: 10733bd12be266141a957b6afb8f0fa8, type: 3}
+        - {fileID: 21300000, guid: 81ed3362ca0bbb24398d00dfca05c141, type: 3}
+        - {fileID: 21300000, guid: cc8c11cb651237541a593d3383e0c659, type: 3}
+        - {fileID: 21300000, guid: 42e3be72cdc095845beac5761da8cdf9, type: 3}
+        - {fileID: 21300000, guid: bf93f2fec4c7fb940871e6b26ee9f12d, type: 3}
+        - {fileID: 21300000, guid: 76a59649abda4634aa462e7411f119cc, type: 3}
+        - {fileID: 21300000, guid: 33ff78d658b65a946be592b49b6d60c9, type: 3}
+        - {fileID: 21300000, guid: dcac9bdc717dd554f926e32b024b5f8a, type: 3}
+        - {fileID: 21300000, guid: dcdcca1d0491816499f5a7be6dc11a79, type: 3}
+        - {fileID: 21300000, guid: 661815a57ec4c7749b833de3d3033377, type: 3}
+        - {fileID: 21300000, guid: 2514e9f57897e664b8fe2cff6c9623b4, type: 3}
+        duration: 1
+        delay: 0
+    SymbolMI4Setup:
+      sprite: {fileID: 21300000, guid: 00836f13db5c86344b1e1f763d11e454, type: 3}
+      csRule:
+        reward: 00000000000000000a0000001900000046000000
+        substitutesForWild: 1
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: d68a9ad2fd62b2343a0b0c3681572f69, type: 3}
+        - {fileID: 21300000, guid: abd397c2a8660ec48893147ab07b318a, type: 3}
+        - {fileID: 21300000, guid: de4f19542bfe45d4a9deb2997b46fee6, type: 3}
+        - {fileID: 21300000, guid: 8a18930d8850d0045922ecd252111859, type: 3}
+        - {fileID: 21300000, guid: fae7a471f441834409cb5a9694f9c7cb, type: 3}
+        - {fileID: 21300000, guid: fd977e8a9c98d75409e2320cc91fbf01, type: 3}
+        - {fileID: 21300000, guid: eaf03dfc10e7c7b449e29fdf8a895b52, type: 3}
+        - {fileID: 21300000, guid: 914f3efe528b7dc4e8d575972974caf3, type: 3}
+        - {fileID: 21300000, guid: 9042b28ad7849e14cb11fd2217e157b2, type: 3}
+        - {fileID: 21300000, guid: eb2aaa51bad17ce4b87e8b26b347eeed, type: 3}
+        - {fileID: 21300000, guid: 3ed764cd615139847b20d8024ace69e3, type: 3}
+        - {fileID: 21300000, guid: a4891559adb4f0d498a3b1b94dc8f7ad, type: 3}
+        - {fileID: 21300000, guid: c0efa4c752729b24c80fb5ab23c51bff, type: 3}
+        - {fileID: 21300000, guid: 64dc59504d3c6454fa5174740eb20f65, type: 3}
+        - {fileID: 21300000, guid: 5c301fd948916c34895f9e1773b3ad5a, type: 3}
+        - {fileID: 21300000, guid: 572981fa50c1f894f948c6d6c45837b4, type: 3}
+        - {fileID: 21300000, guid: 8bd4468646ebbd9499720df2a53416b6, type: 3}
+        - {fileID: 21300000, guid: fd3a0653f7fcb9d40ae1b0c81a523738, type: 3}
+        - {fileID: 21300000, guid: 959f522268b4f2948b93c85eaa4cbe5d, type: 3}
+        - {fileID: 21300000, guid: 795bd2022aa1d4f47a2ee202e1065197, type: 3}
+        - {fileID: 21300000, guid: b03465f7a98328b46ba83436131447fd, type: 3}
+        duration: 1
+        delay: 0
+    SymbolMI5Setup:
+      sprite: {fileID: 21300000, guid: 00c48d495c9b41446a3f0227c4d21a5d, type: 3}
+      csRule:
+        reward: 000000000000000005000000140000003c000000
+        substitutesForWild: 1
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: 00c48d495c9b41446a3f0227c4d21a5d, type: 3}
+        - {fileID: 21300000, guid: f9809d7005105cb48814f80d4b3b637e, type: 3}
+        - {fileID: 21300000, guid: 1f4115f9c84bae04690f1aba34fcbe29, type: 3}
+        - {fileID: 21300000, guid: 704a1dd48336dbc489e2fcc697f25452, type: 3}
+        - {fileID: 21300000, guid: fc7c60c62aedb704b847f04007bb7685, type: 3}
+        - {fileID: 21300000, guid: 4424ac291990e1c4a844d264f23250b9, type: 3}
+        - {fileID: 21300000, guid: 47d9736a3184f4f48a227bd7550f4e22, type: 3}
+        - {fileID: 21300000, guid: 2df1eabb457151a45bfef96f92c1fa2c, type: 3}
+        - {fileID: 21300000, guid: f864d819c7b62bc478ea2a27d3430db0, type: 3}
+        - {fileID: 21300000, guid: e9c22080a5b84424391c3ce9cc1bde0e, type: 3}
+        - {fileID: 21300000, guid: 45a8749fa5ff13047967f2115f0b9859, type: 3}
+        - {fileID: 21300000, guid: 1753dcf8c05bcc849822b22959d2dbd1, type: 3}
+        - {fileID: 21300000, guid: 0a125a834a6a6704581459afce60f16d, type: 3}
+        - {fileID: 21300000, guid: 44c57755b4362814f80cdfe1db00fe4f, type: 3}
+        - {fileID: 21300000, guid: 52bbce8f6afdb934da1526a9f0d5332a, type: 3}
+        - {fileID: 21300000, guid: d367938bb5ba2ea4c982bbd411bfc4d9, type: 3}
+        - {fileID: 21300000, guid: e542970c39f35d948b410e2a2a64e291, type: 3}
+        - {fileID: 21300000, guid: fc138afc134816348ae4abe03e862d68, type: 3}
+        - {fileID: 21300000, guid: ff9dd06ddaaf0914da8043a5677368b6, type: 3}
+        - {fileID: 21300000, guid: c0c70a5a9cf29ae47ac7ed654dd7d7f4, type: 3}
+        - {fileID: 21300000, guid: 5c5a7a02c7c151144b56176ccef4b389, type: 3}
+        duration: 1
+        delay: 0
+    SymbolScatterSetup:
+      sprite: {fileID: 21300000, guid: f68953067424d6643b2a1108fa6b821e, type: 3}
+      csRule:
+        reward: 0000000000000000000000000000000000000000
+        substitutesForWild: 0
+      animationData:
+        frames:
+        - {fileID: 21300000, guid: 349ea35f48ad11840b8b2426f23e92b7, type: 3}
+        - {fileID: 21300000, guid: 6831d0719834fe14ba394e4d5d738832, type: 3}
+        - {fileID: 21300000, guid: 1ef75be7b12cf554b9d1d859b0d472bd, type: 3}
+        - {fileID: 21300000, guid: 980b1e7a53daf854a840b7521f2d0c5e, type: 3}
+        - {fileID: 21300000, guid: 99eec3f89ab35e343bad684411cf0b5f, type: 3}
+        - {fileID: 21300000, guid: ab17e133e6fc0ca49b6cbf0684552a06, type: 3}
+        - {fileID: 21300000, guid: 3ca87f5ae12b5044aa34216a439f9140, type: 3}
+        - {fileID: 21300000, guid: 303523559ade5664597817ec56ae925d, type: 3}
+        - {fileID: 21300000, guid: 8c34feb7b03beb04a8bc075be7484911, type: 3}
+        - {fileID: 21300000, guid: f0319d44719813f40ab181272448a1cf, type: 3}
+        duration: 1
+        delay: 0
+    SymbolWildSetup:
+      sprite: {fileID: 21300000, guid: 81b31b57517443b43845c08fb1ffceb0, type: 3}
+      csRule:
+        reward: 00000000000000005000000064000000c8000000
+        substitutesForWild: 1
+      animationData:
+        frames: []
+        duration: 0
+        delay: 0
